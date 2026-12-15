@@ -1,6 +1,6 @@
 # LinForm — desktop app + browser extension (Linux and Windows 10/11)
 
-LinForm is a cross-platform desktop profile vault and browser extension for filling web forms. It supports optional AES-256-GCM vault encryption, browser approval prompts, and folder-based encrypted vault sync. This repository includes the full installation and usage guide below.
+LinForm is a cross-platform desktop profile vault and browser extension for filling web forms. It supports optional AES-256-GCM vault encryption, browser approval prompts, and folder-based encrypted vault sync.
 
 The **desktop app** holds your profiles (optionally encrypted). The **browser extension** fills
 forms in your normal browser by asking the app for the profile through a small local helper.

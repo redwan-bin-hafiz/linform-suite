@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div id="conn"><span id="dot"></span><span id="connText">Connecting to LinForm…</span></div>
+  <label class="swrow"><span>Show toolbar on all pages</span>
+    <span class="sw"><input type="checkbox" id="barOn"><span class="knob"></span></span></label>
+  <div id="ui" class="hidden">
+    <select id="profile"></select>
+    <button id="fill" class="primary">Fill this page</button>
+    <button id="scan">Scan page fields…</button>
+    <p id="msg"></p>
+    <div id="scanBox" class="hidden">
+      <p class="hint">Fields LinForm doesn't know yet. Enter a value and save: it's stored in your profile in the desktop app.</p>
+      <div id="rows"></div>
+    </div>
+  </div>
+  <script src="fill.js"></script><script src="popup.js"></script>
+</body></html>
+

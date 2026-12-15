@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "LinForm",
+  "version": "2.15.0",
+  "description": "Fills signup and forum forms using the profiles in your LinForm desktop app.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwpPPz0W/RqIf2ggJFBl35nIfliJ25/KSj3asJirM3Nh+CO78jl23Xc6CNMQgLNG9HQXdUSAOBMCfZX+cHmSLa8RrE9PVodQ4GDKCp4bcj47wqO6IpKH5B+vt3wNOb9TSGB9POPsDXPUq1BPzgGbDFjDbf3D0zgGHEKDv71bredkvmyoTvWOkr6drUoQAjy3qt3IesWYFR3y2pzLMmvDk78fGqkFPX6WnOXBFO8Mu4OhMpC8YDmSG9mhs1JRwL3VWIvIXdsotfr9NfaPPiayOvDuLSgLj1x0++is+N5nT75Jtq2PJc6YvNUNVbzAW8dXbkDVtFDUhuDMET8yNuwihiQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinForm",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "linform@local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "fill.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "toggle-toolbar": {
+      "suggested_key": {
+        "default": "Alt+Shift+L"
+      },
+      "description": "Show / hide the LinForm toolbar"
+    },
+    "fill-page": {
+      "suggested_key": {
+        "default": "Alt+Shift+F"
+      },
+      "description": "Fill this page with LinForm"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
