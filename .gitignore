@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+linform-vault.json
+vault.json
+*.vault
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
